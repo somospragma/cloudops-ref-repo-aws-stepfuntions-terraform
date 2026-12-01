@@ -7,6 +7,14 @@ y este proyecto adhiere a [Semantic Versioning](https://semver.org/lang/es/).
 
 ## [Unreleased]
 
+## [1.1.0] - 2026-12-01
+### Added
+- `environment` acepta `prod` además de `dev`, `qa` y `pdn` (en el módulo y en `sample/`).
+
+### Compatibilidad
+- Retrocompatible: no cambian recursos, variables ni outputs.
+
+
 ## [1.0.0] - 2025-02-25
 
 ### Added

@@ -23,12 +23,12 @@ variable "project" {
 }
 
 variable "environment" {
-  description = "Entorno en el que se desplegarán las state machines (dev, qa, pdn)"
+  description = "Entorno en el que se desplegarán las state machines (dev, qa, pdn, prod)"
   type        = string
   
   validation {
-    condition     = contains(["dev", "qa", "pdn"], var.environment)
-    error_message = "El entorno debe ser uno de: dev, qa, pdn."
+    condition     = contains(["dev", "qa", "pdn", "prod"], var.environment)
+    error_message = "El entorno debe ser uno de: dev, qa, pdn, prod."
   }
 }
 
