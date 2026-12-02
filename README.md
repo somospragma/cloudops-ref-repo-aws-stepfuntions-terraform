@@ -162,7 +162,7 @@ El módulo maneja el etiquetado de la siguiente manera:
 |------|-------------|------|---------|:--------:|
 | <a name="client"></a> [client](#input\client) | Identificador del cliente | `string` | n/a | yes |
 | <a name="project"></a> [project](#input\project) | Nombre del proyecto asociado a las state machines | `string` | n/a | yes |
-| <a name="environment"></a> [environment](#input\environment) | Entorno de despliegue (dev, qa, pdn) | `string` | n/a | yes |
+| <a name="environment"></a> [environment](#input\environment) | Entorno de despliegue (dev, qa, pdn, prod) | `string` | n/a | yes |
 | <a name="state_machines_config"></a> [state_machines_config](#input\state_machines_config) | Configuración de state machines en AWS Step Functions | `map(object)` | n/a | yes |
 
 ### Estructura de Configuración
